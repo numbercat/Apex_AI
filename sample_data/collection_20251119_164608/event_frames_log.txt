@@ -1,0 +1,44 @@
+Log File: sample_data\collection_20251119_164608\log_test.txt
+Frames Folder: sample_data\collection_20251119_164608\frames
+Number of Frames: 10
+Log Size: 903 characters
+Model: gpt-5
+
+
+============================================================
+TOKEN USAGE STATISTICS:
+============================================================
+Prompt tokens: 1,148
+Completion tokens: 3,922
+Total tokens: 5,070
+
+============================================================
+
+Here’s a clear, event-by-event summary of what happened in this segment:
+
+Early loadout and looting
+- You started this segment holding R-99 and RE-45 Auto, with the R-99 actively in use. The HUD showed “LOW AMMO,” indicating light ammo was running low (you had 18 in the mag, 48 reserve at one point).
+- You did some routine melee/inspect animations during looting.
+- You picked up several consumables (logged as unknown_218 x2, unknown_219 x4, unknown_221 x4), likely healing/shield items, while moving through Gravity Engine with your full 3-person squad intact.
+
+Scoreboard/match state check
+- Match info showed: 7 squads left, 21 players, and you had 0 kills, 0 assists, 0 damage at that moment.
+- The ring timer was around 1:19–1:16 during this looting sequence.
+- Your armor tracker indicated “NEXT LVL: 450 EVO,” meaning you needed 450 damage to reach the next shield tier.
+
+Weapon swap and ammo pickups
+- You picked up 28 sniper ammo.
+- You then swapped your RE-45 Auto for a Sentinel, ending with Sentinel + R-99 as your loadout.
+- The UI prompted you to “charge” the Sentinel (using shield cells), and you briefly aimed around to set up for potential long-range engagements.
+
+Ultimate status
+- Your ultimate charge was only at 5%, so it was not ready at any point in this segment (per the provided rule: higher number = closer to ready; 100 = ready).
+
+Team status and combat outcomes
+- No knocks, revives, or deaths occurred for your team; all three remained up the whole time.
+- No combat engagements happened for your squad during this sequence—no damage dealt, no knocks, no kills, no assists.
+- While you were looting, the lobby ticked down (at one point the HUD showed 8 squads left, which then dropped to 7), but those eliminations happened elsewhere.
+
+Bottom line
+- This was a quiet mid-game looting and rearming phase at Gravity Engine.
+- You transitioned from a close-range secondary (RE-45) to a long-range option (Sentinel) alongside your R-99, picked up sniper ammo, considered charging the Sentinel, and remained out of fights. The squad stayed full-strength, and the match progressed from 8 to 7 squads remaining without your team contributing damage or eliminations in this segment.

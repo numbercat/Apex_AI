@@ -462,6 +462,11 @@ def summarize_video_with_openai(frames_base64, game_events_text, api_key, model=
 
 {game_events_text}
 
+IMPORTANT: When interpreting the data:
+- "ultimate_cooldown": "0" means the ultimate is NOT ready (0% charged, needs to build up to 100%)
+- "ultimate_cooldown": "100" means the ultimate is ready to use (fully charged)
+- Higher cooldown numbers indicate the ultimate is more charged and closer to being usable
+
 Now, please analyze the video frames that follow. Provide a detailed summary that:
 1. Describes the key actions and events shown in the video
 2. Correlates the visual gameplay with the game data above (weapons used, game phase, inventory, etc.)

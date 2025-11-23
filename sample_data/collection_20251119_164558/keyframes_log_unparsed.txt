@@ -8,8 +8,8 @@ Model: gpt-5
 TOKEN USAGE STATISTICS:
 ============================================================
 Prompt tokens: 1,212
-Completion tokens: 4,306
-Total tokens: 5,518
+Completion tokens: 3,947
+Total tokens: 5,159
 
 ============================================================
 
@@ -26,60 +26,62 @@ GAME EVENTS DATA:
 
 GAMEPLAY SUMMARY:
 ============================================================
-Here’s a frame-by-frame style breakdown and how it ties back to the provided API data.
+Here’s what the video frames show, tied to the provided API data:
 
-1) What happens in the video
+1) Key actions and events on-screen
 - Drop and landing:
-  - The squad (3 players) is in Bot Royale and follows the Jumpmaster (you’re “Following ShadyDevo”). You all glide toward the Gravity Engine POI and land on its rooftop near a pair of loot bins and a roof hatch/zipline area.
-- Early loot:
-  - You open an orange supply bin on the roof.
-  - You look at Energy Ammo x36; a tooltip explicitly says it’s not compatible with your current weapons.
-  - You equip a pistol from the bin: RE-45 (the pickup tooltip briefly says “RE-45 Burst,” but your HUD shows RE-45 Auto once equipped).
-  - Your weapon HUD shows RE-45 with 15 in the mag and 36 reserve ammo (light ammo).
-  - A Med Kit is either on the ground or in your crosshair; a tutorial prompt appears: “This Med Kit will completely refill your Health.”
-  - Teammate loot/pings appear: a nearby weapon is pinged (e.g., G7 Scout and a Nemesis Burst AR are visible in different frames).
-- Legend/tactical prompts:
-  - A prompt appears for Loba’s tactical: “Place a bracelet to teleport to a new location within line of sight,” confirming your legend is Loba.
-- Situation at the end of the clip:
-  - No shots fired, no enemy contact seen or heard. The squad is grouped on the Gravity Engine rooftop continuing to loot and orient.
+  - The squad is in Bot Royale and follows the jumpmaster into Olympus’ Gravity Engine area. Multiple frames show the descent with the “BOT ROYALE” banner and the “Gravity Engine” location callout.
+  - All three teammates land on the rooftop adjacent to multiple orange supply bins.
 
-2) Correlation with the game data
-- Phase: The API says phase="landed". Visually, you’ve just finished the drop and are on the roof opening bins, which matches “landed.”
-- Weapons:
-  - API: weapon0="RE-45 Auto", weapon1="unknown", inUse="RE-45 Auto".
-  - Video: You equip and hold an RE-45, and the second slot looks empty/unset. No secondary weapon is used, matching weapon1 unknown and inUse RE-45 Auto.
-  - The brief “RE-45 Burst” label in the pickup prompt appears to be a mode/tool-tip quirk in Bot Royale; the HUD and API both reflect RE-45 Auto.
+- Early looting:
+  - Immediately after touchdown, a supply bin is opened on the rooftop.
+  - The player hovers a pickup prompt for Energy Ammo x36, which shows “Not compatible with any of your weapons.” They do not take it at that moment.
+  - The player then loots and equips an RE-45 (seen in hand in subsequent frames). HUD shows 15/36 for the RE-45, indicating a 15‑round mag and 36 rounds in reserve.
+
+- Team movement/interaction:
+  - Teammates spread along the rooftop and one pings a ground weapon (looks like an Alternator SMG). The squad sticks close and continues looting the immediate area.
+  - No combat, no enemy presence, and no tactical/ultimate usage occurs in these frames. The right-side tutorial tips mention things like Med Kits and a tactical being ready, but those are generic prompts; nothing is actually used.
+
+- State of the match:
+  - Early match conditions are evident: “8 squads left,” ring timer ~1:28, and the first looting pass just after landing.
+
+2) Correlation with the provided game data
+- Phase: “landed”
+  - Matches the visuals: the team has just completed their drop and begun looting on the Gravity Engine rooftop.
+
+- Weapons/in-use:
+  - API: weapon0 = RE-45 Auto, weapon1 = unknown; inUse = RE-45 Auto.
+  - Matches exactly: the RE-45 is visibly equipped and fired/held; the second weapon slot appears not yet filled.
+
+- Ammunition/inventory:
+  - HUD shows the RE-45 with 15/36 ammo. That 36 reserve strongly suggests the 36 in inventory is Light Rounds.
+  - API: inventory_0 = unknown_167, amount 36. Based on the HUD and weapon, unknown_167 is very likely Light Ammo x36 (consistent with the RE-45’s reserve count).
+  - The Energy Ammo x36 prompt on-screen is a separate ground item (the tooltip even says it’s incompatible), which the player appears not to pick up during these frames.
+  - API: inventory_3 = unknown_219, amount 4. This is most likely a stack of four small consumables (commonly Shield Cells or Syringes). The HUD doesn’t explicitly show which, but a stack size of 4 aligns with either Cells or Syringes early on.
+
 - Ultimate:
-  - API: ultimate_cooldown "0". At match start this typically means no cooldown timer is running (you haven’t used it yet). Visually, your ultimate meter appears to be charging (Loba’s Black Market), which is normal right after landing.
-- Inventory:
-  - API: inventory_0: unknown_167 amount 36. In the frames, you look directly at Energy Ammo x36 and the game tells you it’s not compatible. That strongly suggests unknown_167 = Energy Ammo (36).
-  - API: inventory_3: unknown_219 amount 4. You also see a Med Kit prompt on screen. While the HUD doesn’t explicitly show which stack this is, a stack of 4 at this stage is most likely small consumables (e.g., 4 Syringes or 4 Shield Cells). The med kit tutorial prompt indicates healing items are present nearby, but the exact identity of unknown_219 can’t be confirmed from the frames alone.
+  - API: ultimate_cooldown = “0” indicates the ultimate is available/charged at this moment. The video does not show it being used.
 
-3) Important moments
-- Movement:
-  - Coordinated drop following the Jumpmaster, clean descent to the Gravity Engine rooftop. No split-off; the team stays tight.
+3) Important moments identified
+- Movement: Following the jumpmaster during descent; coordinated rooftop landing at Gravity Engine; teammates fan out slightly but remain close to continue looting.
 - Looting:
-  - Immediate bin open on landing.
-  - Equip RE-45 and gather initial ammo.
-  - Considered Energy Ammo (x36) but it’s incompatible with your current loadout.
-  - Teammate pings weapons (G7 Scout, Nemesis Burst AR appear), indicating good early communication about upgrades.
-- Legend usage:
-  - Loba’s tactical/ultimate prompts are visible; no tactical or ultimate is deployed yet.
-- Combat:
-  - None in this segment. No gunfire, no enemy silhouettes or damage taken.
-- Team interactions:
-  - You follow Jumpmaster to a safe rooftop and begin systematic looting together.
-  - Pings and proximity indicate the squad is coordinated and gearing up before rotating.
+  - Opening the first supply bin immediately after landing.
+  - Equipping an RE-45 as the first weapon.
+  - Seeing Energy Ammo x36 on the ground and correctly ignoring it due to incompatibility with the RE-45.
+  - A teammate pings a weapon (Alternator), showing early team communication around available loot.
+- No combat yet:
+  - No shots exchanged, no enemy pings, no knocks/downs, and no damage indicators.
+- Abilities:
+  - Tutorial prompts mention tacticals/med kits but there’s no actual activation of tactical or ultimate in the frames shown.
 
 4) Sequence of events and outcome
 - Sequence:
-  - Midair: Bot Royale overlay appears; you’re following the Jumpmaster toward Gravity Engine.
-  - Landing: Touch down on the rooftop by the loot bins.
-  - First loot: Open bin; inspect Energy Ammo (can’t use). Equip RE-45.
-  - Consolidate: HUD shows RE-45 with 15/36; teammate runs past and pings weapons; a Med Kit prompt appears; Loba tactical tip shows.
-- Outcome:
-  - The team secures a safe landing and begins early looting with no opposition.
-  - You’re armed with an RE-45 Auto, have some reserve ammo, and carry at least one stack of 36 Energy Ammo you can’t use yet plus a small stack of 4 consumables (likely syringes or cells).
-  - No eliminations or damage traded; the squad is set to continue looting/rotating inside Gravity Engine.
+  1) The squad dives into Gravity Engine (Bot Royale mode).
+  2) Lands cleanly on a rooftop beside multiple supply bins.
+  3) Opens a bin; evaluates Energy Ammo (incompatible).
+  4) Picks up and equips an RE-45, ending up with 15 in mag and 36 reserve (Light Ammo).
+  5) Teammates continue to loot nearby; a ground weapon is pinged for the team.
+  6) No enemies encountered; the team remains intact with 8 squads left and over a minute until the next ring timing.
 
-In short: the frames show a clean, coordinated drop into Gravity Engine in Bot Royale, immediate loot of an RE-45, some incompatible Energy Ammo spotted, teammate weapon pings, and early-game setup with Loba—no combat engagement before the clip ends. This aligns with the API: landed phase, RE-45 Auto in hand, second slot empty, ultimate not on cooldown yet, and a 36-count ammo stack matching the Energy Ammo seen on screen.
+- Outcome:
+  - Safe, uncontested landing and initial loot secured. Player has a functional close-range pistol (RE-45) plus a small reserve of Light Ammo, likely a small stack of consumables, and ultimate available but unused. The clip ends with the squad stable and preparing to transition into further looting or rotation inside Gravity Engine.

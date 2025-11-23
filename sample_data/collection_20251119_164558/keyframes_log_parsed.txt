@@ -8,8 +8,8 @@ Model: gpt-5
 TOKEN USAGE STATISTICS:
 ============================================================
 Prompt tokens: 1,191
-Completion tokens: 3,498
-Total tokens: 4,689
+Completion tokens: 3,845
+Total tokens: 5,036
 
 ============================================================
 
@@ -36,52 +36,58 @@ Total Events: 6
 
 GAMEPLAY SUMMARY:
 ============================================================
-Here’s a frame-by-frame style breakdown, tied to the provided game data.
+Here’s a frame-by-frame style breakdown that ties the visuals to the provided game data and calls out the key beats.
 
-1) Key actions and events shown
-- Drop and landing:
-  - The squad is dropping into Olympus, heading for the Gravity Engine POI. The on-screen banner identifies the limited-time mode as “BOT ROYALE.”
-  - You are following the jumpmaster (ShadyDevx0) and land together on the rooftop near the rotating fan structure and a large orange loot bin.
-- Initial loot:
-  - You spot Energy Ammo x36 on the rooftop. The tooltip explicitly says it’s not compatible with your current weapons.
-  - You open/loot a container and equip an RE-45 (shown with a prompt calling it “RE-45 BURST,” though it’s functionally the RE-45 sidearm in this mode).
-  - After equipping, your HUD shows 15 rounds in the mag with 36 in reserve for the RE-45.
-- Test fire and team interaction:
-  - You fire a couple of shots (mag drops from 15 to 13).
-  - A teammate runs by and pings another ground weapon (SMG/AR silhouette); you haven’t picked up a second gun yet.
-- Item/ability tutorial prompts:
-  - A right-side tip explains “This Mist will temporarily refill your Health,” introducing a healing item specific to the mode.
-  - Another tip reads “Place a translocater to portal you to enemies within the area,” indicating your legend’s tactical/ultimate tutorial for this LTM.
+1) What happens in the video
+- Skydive and landing
+  - The squad (three players) hot-drops onto Olympus at the Gravity Engine POI.
+  - You are “Following ShadyDevo” as Jumpmaster. The “BOT ROYALE” banner is visible during the descent, and there are 30 squads left when you’re dropping.
+  - You peel off onto a rooftop pad with a single loot bin near a circular platform.
+
+- Initial loot
+  - You open the bin immediately on landing.
+  - You look at/pick up Energy Ammo x36. A tutorial callout appears: “Energy Ammo x36 — Not compatible with any of your weapons,” confirming your current weapon doesn’t use energy ammo.
+  - You then pick up a pistol from the bin: the pickup card shows “RE-45” (in the clip the card label flashes “RE-45 Burst,” but in inventory/HUD it behaves as the standard RE-45 sidearm).
+  - Shortly after equipping the RE-45, the magazine displays 15 rounds, then 13 (likely two test shots fired).
+
+- Early movement and team positioning
+  - Teammate ShadyDevo runs past you across the rooftop. Another ground weapon is visible nearby, which you aim over but don’t pick up.
+  - Tutorial tips pop up (e.g., Med Kit explanation; a tactical-use hint). No combat or enemy contact is shown in these frames.
 
 2) Correlation to the provided game data
-- Phase: The API says phase: landed. This matches the visuals: you’ve completed the drop and are actively looting the roof at Gravity Engine.
-- Weapons:
-  - weapon0: RE-45 Auto → Matches the video: you equip and are “Using: RE-45 Auto.” You also fire it.
-  - weapon1: unknown → Matches the HUD: your second slot is empty; you haven’t picked up a second weapon yet.
-- Player status:
-  - ultimate_cooldown: "0" → Lines up with the early-match tutorial prompts in this LTM; your ultimate appears available/ready at start or has no initial cooldown here.
-- Inventory:
-  - inventory_0: unknown_167 x36 → Visible as Energy Ammo x36 on-screen. It is “Not compatible with any of your weapons,” consistent since the RE-45 uses Light Ammo. So unknown_167 = Energy Ammo.
-  - inventory_3: unknown_219 x4 → Likely the “Mist” healing charges introduced by the mode (the on-screen tip calls out Mist healing). So unknown_219 probably corresponds to Mist x4.
+- Phase: landed
+  - Matches exactly. The sequence shows skydive, touchdown, and immediate looting at Gravity Engine.
 
-3) Important moments identified
-- Drop coordination: Following the jumpmaster down to Gravity Engine; team lands together cleanly.
-- Early looting:
-  - Spot and evaluate Energy Ammo (not useful yet).
-  - Secure a first weapon (RE-45). This is a key early safety step.
-- First shots:
-  - Two test rounds fired from the RE-45 (mag shows 15 → 13), verifying the weapon and possibly checking recoil/sound.
-- Team communication:
-  - A teammate pings a weapon nearby, signaling loot sharing and encouraging you to upgrade or fill the second slot.
-- Ability/item onboarding:
-  - LTM-specific prompts explain Mist (temporary health refill) and a “translocater” ability/portal mechanic; indicates you have access to healing and mobility/engagement tools early.
+- Weapons
+  - weapon0: RE-45 Auto and Using: RE-45 Auto in the data aligns with what’s shown in hand and HUD after the pickup.
+  - weapon1: unknown also matches the clip—there’s no second gun equipped yet, only one sidearm visible.
+  - Note: The pickup card briefly says “RE-45 Burst,” which seems to be a Bot Royale/tutorial labeling variant, but the functional weapon in use is the RE-45 sidearm noted in the data.
 
-4) Sequence of events and outcome
-- 1:29–1:26: In-air approach to Gravity Engine; “BOT ROYALE” banner displayed; team is grouped and following the jumpmaster.
-- 1:25–1:23: Touchdown on the Gravity Engine rooftop near a large orange supply bin and circular fan structure.
-- 1:22: You look at Energy Ammo x36; tooltip states it’s incompatible with your current weapon loadout.
-- Immediately after: You loot a bin/ground cache and equip an RE-45. HUD shows 15 in mag, 36 reserve for the pistol.
-- You take two test shots (mag to 13). No enemies visible; no damage taken.
-- A teammate (ShadyDevx0) pings a nearby weapon. You still have only the RE-45 equipped at this point.
-- Tutorial tips for Mist healing and a “translocater portal” ability appear, and your ultimate cooldown is effectively ready per the data (cooldown = 0).
-- Outcome: Safe, uncontested landing and initial loadout secured (RE-45 only). You’re positioned to continue looting for a second weapon and compatible ammo. No combat or eliminations occur in these frames; the squad remains intact and begins the early-game loot phase in Bot Royale.
+- Inventory
+  - inventory_0: unknown_167 x36 correlates with the Energy Ammo x36 you picked up (the game explicitly says it’s not compatible with the RE-45, which uses Light Ammo).
+  - inventory_3: unknown_219 x4 likely represents early healing (e.g., a stack of syringes) consistent with the on-screen healing tutorial tip; exact item type isn’t rendered, but the count and tip suggest basic heals on hand.
+
+- Ultimate status
+  - ultimate_cooldown: "0" is consistent with no ultimate use in the clip. There’s no ult animation or charge usage visible. The on-screen hint references a tactical action rather than an ultimate.
+
+3) Important moments
+- Combat: None in the shown frames. No enemy contact, damage, or downs.
+- Looting:
+  - Open a single rooftop bin and grab Energy Ammo (not usable yet) and the RE-45.
+  - Consider a second ground weapon but do not pick it up.
+- Movement:
+  - Clean drop-in, rooftop traverse, teammate moving to the next area.
+- Team interactions:
+  - You follow the Jumpmaster to the POI and land together. No revives, callouts, or shared loot drops beyond proximity movement.
+- Tutorials:
+  - Multiple onboarding tips appear (ammo compatibility, Med Kit info, a tactical-use hint), consistent with Bot Royale’s guided experience.
+
+4) Sequence and outcome
+- Sequence
+  - Drop → land on Gravity Engine rooftop → open loot bin → pick up Energy Ammo x36 (not compatible) → pick up and equip RE-45 → likely fire two test shots (mag goes 15 → 13) → teammate moves ahead → you hover a second weapon but don’t swap.
+- Outcome
+  - The squad is intact with no engagements yet.
+  - You’re kitted with a single weapon (RE-45) and some early heals; you also carry Energy Ammo that doesn’t match your current gun.
+  - Game state remains early “landed” phase, 30 squads still alive, and you’re poised to continue looting or rotate into first contact.
+
+In short: A coordinated Bot Royale drop onto Gravity Engine, quick bin loot leading to a RE-45 loadout, a mismatched Energy Ammo pickup, and early repositioning with the team—no combat or eliminations occur in these frames.

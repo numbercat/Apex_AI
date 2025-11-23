@@ -1,0 +1,92 @@
+Video: sample_data\collection_20251119_164608\gameplay_recording.mp4
+Log: sample_data\collection_20251119_164608\log_test.txt
+Number of Frames: 12
+Model: gpt-5
+
+
+============================================================
+TOKEN USAGE STATISTICS:
+============================================================
+Prompt tokens: 1,336
+Completion tokens: 3,769
+Total tokens: 5,105
+
+============================================================
+
+GAME EVENTS DATA:
+============================================================
+{"me":{"weapons":"{\"weapon0\":\"RE-45 Auto\",\"weapon1\":\"R-99\"}"}}
+{"me":{"inUse":"{\"inUse\":\"R-99\"}"}}
+{"me":{"inventory_3":"{\"name\":\"unknown_221\",\"amount\":\"4\"}"}}
+{"me":{"inventory_2":"{\"name\":\"unknown_218\",\"amount\":\"2\"}"}}
+{"me":{"inUse":"{\"inUse\":\"mp_weapon_agnostic_karambit_primary\"}"}}
+{"me":{"inventory_5":"{\"name\":\"unknown_219\",\"amount\":\"4\"}"}}
+{"match_info":{"tabs":"{\"kills\":0,\"assists\":0,\"teams\":7,\"players\":21,\"damage\":0,\"cash\":null}"}}
+{"me":{"inUse":"{\"inUse\":\"RE-45 Auto\"}"}}
+{"me":{"weapons":"{\"weapon0\":\"Sentinel\",\"weapon1\":\"R-99\"}"}}
+{"me":{"inUse":"{\"inUse\":\"Sentinel\"}"}}
+{"me":{"inUse":"{\"inUse\":\"mp_weapon_agnostic_karambit_primary\"}"}}
+{"me":{"ultimate_cooldown":"{\"ultimate_cooldown\":\"5\"}"}}
+{"me":{"inUse":"{\"inUse\":\"Sentinel\"}"}}
+{"me":{"inUse":"{\"inUse\":\"mp_weapon_agnostic_karambit_primary\"}"}}
+
+============================================================
+
+GAMEPLAY SUMMARY:
+============================================================
+Here’s what’s happening in the clip, tied to the provided telemetry:
+
+1) Key actions and on-screen events
+- Location and phase: The squad is inside Gravity Engine (Olympus) during a quiet midgame loot phase. The ring timer shows ~1:19 left, and the HUD shows 7 squads / 21 players remaining.
+- Team state: All three squadmates are alive and together, moving around the same loot area without enemies nearby. No shots fired or damage taken.
+- Looting and pings:
+  - You look at a Med Kit on the floor and ping it (the tutorial banner says “This Med Kit will completely refill your health.”).
+  - You look at Light Rounds (x48) and pick them up to address a LOW AMMO warning on your R-99.
+  - You look at Sniper Ammo (x28). In one frame it shows “Not compatible with any of your weapons,” implying at that moment you did not have a sniper equipped.
+- Weapon handling and swaps:
+  - You start out with an SMG (R-99) visible.
+  - You interact with a RE-45 Auto on the floor (considering a swap).
+  - You then pick up and handle a Sentinel (bolt-action), performing a reload/handling animation.
+  - You swap back to the R-99 to continue looting and pick up light ammo.
+  - Later, a Sentinel is shown on the floor with the prompt “Hold Replace,” suggesting you may have dropped it again (or were hovering the option to pick it up).
+- Movement/stance: You periodically stow weapons and have your heirloom/knife out (karambit) while moving and looking around. No tactical/ultimate usage is shown or hinted.
+
+2) Correlation to the game data
+- Weapons:
+  - Data shows you began with RE-45 Auto + R-99, matching the early floor loot consideration.
+  - Data then updates to Sentinel + R-99, which aligns with the Sentinel animation and you actively using it (“inUse: Sentinel”).
+- Current weapon in use:
+  - The log alternates between “inUse: R-99,” “inUse: Sentinel,” and “inUse: mp_weapon_agnostic_karambit_primary,” which exactly matches the visuals of swapping between R-99, Sentinel, and pulling out the karambit while moving.
+- Ammo and looting:
+  - The “LOW AMMO” warning appears on-screen for light ammo; you then pick up Light Rounds x48. That resolves the immediate ammo shortage for the R-99.
+  - The Sniper Ammo “not compatible” message appears at a moment when you apparently didn’t have a sniper equipped, consistent with either dropping the Sentinel or hovering a swap before confirming it. The final frame shows the Sentinel on the ground with a “Hold Replace” prompt, reinforcing that state.
+- Match state:
+  - The match_info shows 7 squads / 21 players, 0 kills, 0 damage—exactly what’s seen in the HUD. No combat occurs in the clip.
+- Ultimate:
+  - ultimate_cooldown = 5 means your ultimate is only ~5% charged and not ready. No ultimate visuals or audio cues appear.
+
+3) Important moments (combat, looting, movement, team interactions)
+- Looting:
+  - Med Kit ping for the team.
+  - Picking up Light Rounds to fix the R-99 ammo shortage.
+  - Considering Sniper Ammo, but at least at one point not holding a compatible weapon.
+- Weapon decisions:
+  - Initial RE-45 + R-99.
+  - Swap to Sentinel + R-99 and perform a reload/handling animation on the Sentinel.
+  - Later, Sentinel is back on the floor as a potential pickup (likely dropped), suggesting indecision about running a sniper in this environment.
+- Team interactions:
+  - Teammates are in close proximity; you’re pinging loot for them.
+- No combat:
+  - No engagements, damage, or knocks. This is a rotation/loot consolidation moment before the next fight.
+
+4) Sequence and outcome
+- Sequence (condensed):
+  - Start: Inside Gravity Engine with R-99 equipped; examine a RE-45 on the ground.
+  - Ping Med Kit for squad.
+  - Swap into a Sentinel (replacing the RE-45), handle/reload it.
+  - Stow to karambit while repositioning.
+  - Switch back to R-99; pick up Light Rounds x48 to clear the low-ammo state.
+  - Look at Sniper Ammo; at one point it’s not compatible (suggesting you aren’t currently holding the Sentinel).
+  - Sentinel appears on the floor with a “Hold Replace” prompt (likely dropped or not yet picked up).
+- Outcome:
+  - End of the clip finds the squad intact, no damage, no kills, still looting in Gravity Engine. You have R-99 in hand with improved light ammo reserves, your ultimate charge is very low (~5%), and the Sentinel is available on the ground if you choose to commit to a sniper again. Seven squads remain as the ring is about to close.

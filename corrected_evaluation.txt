@@ -1,0 +1,41 @@
+Log File: sample_data/collection_20251119_164558/log_test.txt
+Frames Folder: sample_data/collection_20251119_164558/frames
+Number of Frames: 1
+Log Size: 353 characters
+Model: gpt-4o
+
+
+============================================================
+TOKEN USAGE STATISTICS:
+============================================================
+Prompt tokens: 343
+Completion tokens: 364
+Total tokens: 707
+
+============================================================
+
+Based on the provided game log data and the in-game screenshot, here’s a detailed summary of the gameplay session so far:
+
+1. **Game Phase**: 
+   - The game is currently in the "landed" phase, indicating that the team has just landed and started looting.
+
+2. **Ultimate Cooldown**:
+   - The ultimate ability for the player is at 0% cooldown, meaning it is not charged and cannot be used yet. The player needs to wait for it to charge up to 100% to become available.
+
+3. **Weapons and Ammo**:
+   - The player has two weapons: the RE-45 Auto and an unknown weapon. 
+   - The RE-45 Auto is the weapon currently in use.
+   - The player has some ammunition, indicated by "unknown_167" in the inventory with an amount of 36, which likely refers to light ammo for the RE-45 Auto.
+
+4. **Inventory**:
+   - The inventory also shows "unknown_219" with an amount of 4, possibly indicating another type of item like consumables or grenades, though the exact type isn’t clear.
+
+5. **Current Scene (Screenshot)**:
+   - The player is near a supply bin containing a syringe (for health recovery) and energy ammo.
+   - There are 9 squads remaining in the match, with 28 players left.
+
+6. **Progression**:
+   - The team is still in the looting phase, gathering supplies to prepare for encounters with enemies.
+   - No significant combat seems to have occurred yet, as there are no mentions of kills, knockdowns, or damage dealt in the logs.
+
+Overall, the active goal seems to be looting and preparing for future engagements as the team progresses further into the match.

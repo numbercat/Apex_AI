@@ -1,0 +1,55 @@
+Video: sample_data\collection_20251119_164608\gameplay_recording.mp4
+Log: None
+Number of Frames: 156
+Model: gpt-5
+
+
+============================================================
+TOKEN USAGE STATISTICS:
+============================================================
+Prompt tokens: 10,965
+Completion tokens: 3,862
+Total tokens: 14,827
+
+============================================================
+
+GAMEPLAY SUMMARY:
+============================================================
+Here’s a concise, chronological breakdown of what happens across the frames:
+
+Context and squad
+- Location: Gravity Engine (as shown on HUD).
+- Squad: Full trio alive (you as Loba; teammates ShadyOneXD and DevDynamo).
+- Match state: Mid/late game. 8 squads left at the start of the sequence, dropping to 7 as other teams fight elsewhere. Ring timer hovers around 1:19 → 1:11.
+
+Looting and loadout changes
+- You start on a rooftop loot panel with low Light ammo on an R-99 SMG (18 in mag, no extended mag visible).
+- You look at/ping several items:
+  - Light Rounds x48 (compatible with your R-99).
+  - Med Kit (tutorial tip appears explaining what it does).
+  - Sniper Ammo x28 (initially “not compatible with any of your weapons,” indicating you didn’t have a sniper yet).
+- You consider and then pick up a Sentinel sniper rifle (the prompt switches to showing Sentinel details, and your HUD later shows the Sentinel equipped).
+- You reload the Sentinel (4-round mag) and gather enough Sniper ammo to sit at 4 in mag with 20–29 reserve shown later.
+- You pick up a Level 1 Backpack (white) and check Syringes (tutorial tip appears for the backpack).
+- You pass by or inspect another weapon (an RE-45/Nemesis prompt shows briefly), but you keep R-99 + Sentinel as your main loadout.
+
+Movement and positioning
+- You and your squad rotate across connected rooftops and ramps marked “WATCH STEP,” maintaining high ground.
+- You repeatedly scan the central yard—an open area with crates, cover, and ziplines—but no enemies appear in view in these frames.
+- Teammates reposition: ShadyOneXD stays nearby on the roof; DevDynamo moves across to another structure. You ping a few items along the way.
+
+Combat and abilities
+- No shots fired and no incoming shots taken in these frames.
+- No damage dealt or received; shields/health remain intact.
+- You repeatedly inspect Loba’s heirloom/knife while moving (cosmetic animation).
+- Loba’s ultimate charge percentage slowly climbs (Black Market not deployed here). No tactical/ultimate used.
+- The Sentinel’s “charge shot” option appears on HUD, but it doesn’t look like you actually charge it in this sequence.
+
+State at the end
+- Loadout: R-99 SMG (light ammo, still relatively low), Sentinel (reloaded; decent sniper ammo reserve).
+- Inventory: Now has a Level 1 Backpack; at least one Med Kit nearby and Syringes available (unclear if you took the Med Kit).
+- Position: High ground rooftop overlooking the central area, squad intact, 7 squads remaining, ring timer ~1:11.
+
+Key takeaways
+- This segment is a midgame loot-and-rotate phase: you stabilize ammo, upgrade to a Sentinel for long-range pressure, secure a backpack, and take rooftop positions to scout.
+- No direct combat occurs; the team plays for position and information as other squads fight elsewhere.

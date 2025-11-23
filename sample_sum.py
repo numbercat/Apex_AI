@@ -121,6 +121,11 @@ def summarize_with_openai(log_content, frames_base64, api_key, model="gpt-5"):
 
 {log_content}
 
+IMPORTANT: When interpreting the data:
+- "ultimate_cooldown": "0" means the ultimate is NOT ready (0% charged, needs to build up to 100%)
+- "ultimate_cooldown": "100" means the ultimate is ready to use (fully charged)
+- Higher cooldown numbers indicate the ultimate is more charged and closer to being usable
+
 Please analyze the screenshots that follow and provide a detailed summary of what happened during this gameplay session. Focus on key events like kills, knockdowns, damage dealt, team status changes, and match progression. Be specific about the sequence of events."""
         })
     else:

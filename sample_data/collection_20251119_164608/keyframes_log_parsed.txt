@@ -1,0 +1,97 @@
+Video: sample_data\collection_20251119_164608\gameplay_recording.mp4
+Log: sample_data\collection_20251119_164608\log_test.txt
+Number of Frames: 12
+Model: gpt-5
+
+
+============================================================
+TOKEN USAGE STATISTICS:
+============================================================
+Prompt tokens: 1,241
+Completion tokens: 4,177
+Total tokens: 5,418
+
+============================================================
+
+GAME EVENTS DATA:
+============================================================
+Total Events: 14
+
+=== WEAPONS ===
+  weapon0: RE-45 Auto
+  weapon1: R-99
+  weapon0: Sentinel
+  weapon1: R-99
+
+=== PLAYER STATUS ===
+  Using: R-99
+  Using: mp_weapon_agnostic_karambit_primary
+  Using: RE-45 Auto
+  Using: Sentinel
+  Using: mp_weapon_agnostic_karambit_primary
+  ultimate_cooldown: {"ultimate_cooldown":"5"}
+  Using: Sentinel
+  Using: mp_weapon_agnostic_karambit_primary
+
+=== INVENTORY ===
+  inventory_3: unknown_221 x4
+  inventory_2: unknown_218 x2
+  inventory_5: unknown_219 x4
+
+=== OTHER EVENTS ===
+  {'match_info': {'tabs': '{"kills":0,"assists":0,"teams":7,"players":21,"damage":0,"cash":null}'}}
+
+============================================================
+
+GAMEPLAY SUMMARY:
+============================================================
+Here’s what the clip shows, tied closely to the API data you provided.
+
+1) Key actions and on-screen events
+- Location and game state: The squad is inside the Gravity Engine POI. The HUD shows 8 squads left at the very start, then quickly 7 squads left (21 players total). Ring timer ~1:19 remains when most of these frames are shown.
+- Loadout handling:
+  - The player is carrying an R-99 (seen with 18 rounds in the mag and “LOW AMMO” on HUD).
+  - They switch to a Sentinel, reload it (you can see the long rifle and a 4/28 sniper ammo count).
+  - They briefly put weapons away and spin the universal karambit (melee inspect/idle).
+- Looting and pings:
+  - The player looks over floor loot: light ammo, a med kit, and sniper ammo are visible.
+  - They pick up or at least hover and consider picking up Light Rounds x48 (marked “COMPATIBLE WITH YOUR WEAPON”).
+  - They ping items (the ping banner appears next to the pickup cards). A med kit pickup prompt is visible with the tutorial tip “This Med Kit will completely refill your Health.”
+- Weapon swap consideration:
+  - At one point, the pickup card shows “Sniper Ammo x28 – Not compatible with any of your weapons,” indicating the player had just dropped their sniper.
+  - Immediately afterward, the Sentinel is highlighted on the floor again with the “REPLACE” prompt, suggesting they’re about to re‑equip the Sentinel after momentarily dropping it.
+- Team presence: A teammate is nearby on the same platform, and the team list shows all three teammates alive and healthy. No combat sounds or hit markers appear; this is a safe, mid-rotation loot moment.
+
+2) Correlation with the provided game data
+- Weapons:
+  - Data shows progression from RE‑45 + R‑99 to Sentinel + R‑99:
+    - weapon0: RE‑45 Auto; weapon1: R‑99
+    - then weapon0: Sentinel; weapon1: R‑99
+  - On screen we clearly see the R‑99 in use (18-round mag, “LOW AMMO”) and the Sentinel (4/28 after reload). The “Using: mp_weapon_agnostic_karambit_primary” lines match the repeated melee/karambit inspect seen in multiple frames.
+  - The “Using: RE‑45 Auto” entry likely occurred earlier in the clip before the visible switch to Sentinel.
+- Ultimate charge:
+  - ultimate_cooldown: {"ultimate_cooldown":"5"} indicates the ultimate is only 5% charged (nowhere near ready). No ult usage is seen or implied in the footage.
+- Inventory:
+  - INVENTORY shows unknown_218/219/221 in stacks. While the names are opaque here, visually we do see the player considering med kits, ammo stacks, etc., which fits typical consumable/ammo looting during this phase.
+- Match info:
+  - {'kills':0,'assists':0,'teams':7,'players':21,'damage':0} matches what we see: there’s no fighting, no damage dealt, and the squads drop to 7/21 as the clip proceeds.
+
+3) Important moments (combat, looting, movement, team interactions)
+- Looting:
+  - The main activity is consolidating ammo for the R‑99 (picking Light Rounds x48).
+  - The player also checks med kits and sniper ammo on the floor.
+- Loadout decisions:
+  - The player reloads the Sentinel, drops it briefly, realizes they’d lose sniper capability (prompt says “not compatible with any of your weapons” for sniper ammo), then hovers to pick the Sentinel back up. This suggests settling on an R‑99 + Sentinel close/long‑range combination.
+- Team interactions:
+  - Items are pinged for squadmates while everyone is grouped. A teammate is visible close by; no active callouts for hostiles or pushes.
+- Movement/combat:
+  - Minimal movement within the interior platform at Gravity Engine.
+  - No combat occurs; the HUD still shows “damage: 0,” no hit indicators, and no shots fired beyond weapon reloads/handling.
+
+4) Sequence of events and outcome
+- Early in the clip: Player is on R‑99 with low light ammo; 8 squads left.
+- They switch to Sentinel and reload it; squads tick down to 7.
+- They idle/inspect with the melee karambit.
+- They focus on loot: grab or at least consider Light Rounds x48; look at a med kit; ping items.
+- They briefly drop the Sentinel (sniper ammo shows “not compatible”), then decide to re‑equip it (Sentinel highlighted again).
+- Outcome at the end of the clip: The player is set up to run R‑99 + Sentinel, has just picked up more light ammo (still flagged LOW AMMO overall), carries at least some sniper ammo (~28 reserve shown earlier), and remains unengaged in a safe looting phase with 7 squads/21 players left and an ultimate at only 5% charge. The team is together and healthy, preparing for the next rotation or potential engagement.
